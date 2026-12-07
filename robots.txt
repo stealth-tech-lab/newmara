@@ -1,25 +1,25 @@
 User-agent: *
 Allow: /
-Disallow: /client-portal.html
+
 
 User-agent: OAI-SearchBot
 Allow: /
-Disallow: /client-portal.html
+
 
 User-agent: OAI-AdsBot
 Allow: /
-Disallow: /client-portal.html
+
 
 User-agent: GPTBot
 Allow: /
-Disallow: /client-portal.html
+
 
 User-agent: Googlebot
 Allow: /
-Disallow: /client-portal.html
+
 
 User-agent: Bingbot
 Allow: /
-Disallow: /client-portal.html
+
 
 Sitemap: https://newmara.com/sitemap.xml
