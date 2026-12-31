@@ -404,3 +404,51 @@ h3{font-weight:500;letter-spacing:-.025em}
   .nav-cta{background:#111!important;color:#fff!important;padding:12px 16px!important;border:1px solid #111!important;font-weight:700!important}
   .nav-cta:hover,.nav-cta.active{background:#2a2927!important;color:#fff!important;border-color:#2a2927!important}
 }
+
+/* Consistent responsive spacing — preserve Newmara’s typography and visual identity. */
+.section{padding:88px 0}
+.kicker{margin-bottom:16px}
+.section-head{margin-bottom:34px}
+.section-head p{margin-top:16px}
+.split>.section-head{margin-bottom:0}
+.body-copy p:last-child,.wide-copy p:last-child{margin-bottom:0}
+.card-no{margin-bottom:26px}
+.card{min-height:220px}
+.actions{margin-top:28px}
+@media(max-width:960px){
+  .section{padding:56px 0}
+  .section-head{margin-bottom:28px}
+  .split,.contact-wrap{gap:24px}
+  .split>.section-head{margin-bottom:0}
+  .split>.body-copy>p:first-child{margin-top:0}
+  .hero{min-height:540px}
+  .hero.compact{min-height:380px}
+  .hero-content{padding:54px 0}
+  .hero-copy{margin-top:20px;line-height:1.6}
+  .card,.form-card{min-height:0;padding:26px}
+  .card-no{margin-bottom:20px}
+  .grid-2,.grid-3,.grid-4,.portfolio-grid{gap:16px}
+  .form-grid{grid-template-columns:1fr}
+  .wide-copy{margin-bottom:26px}
+  .contact-copy p{margin-top:16px}
+}
+@media(max-width:600px){
+  .section{padding:46px 0}
+  .kicker{margin-bottom:13px}
+  .section-head{margin-bottom:24px}
+  .section-head h2,.contact-copy h2{font-size:clamp(32px,8.4vw,40px);line-height:1.08}
+  .section-head p{font-size:16px;line-height:1.62;margin-top:13px}
+  .body-copy p{font-size:16px;line-height:1.7;margin-bottom:15px}
+  .split,.contact-wrap{gap:18px}
+  .hero{min-height:460px}
+  .hero.compact{min-height:0}
+  .hero-content{padding:48px 0}
+  .hero.compact h1{font-size:clamp(36px,10vw,46px)}
+  .actions{gap:10px;margin-top:22px}
+  .card,.form-card,.portfolio-card{padding:22px}
+  .card h3{font-size:25px;margin-bottom:10px}
+  .card-no{margin-bottom:18px}
+  .strategy-item{padding:20px 16px}
+  .footer-columns{gap:24px;margin:28px 0 24px;padding-top:24px}
+  .footer{padding:32px 0}
+}
